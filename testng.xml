@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="FrameWork">
+    <listeners >
+        <listener class-name="listeners.CustumListener"></listener>
+
+    </listeners>
+    <!--test verbose="2" preserve-order="true" name="Login Test">
+        <classes>
+            <class name="com.makemytrip.testcases.LoginPageTest"></class>
+        </classes>
+    </test-->
+    <test verbose="2" preserve-order="true" name="Search Flight Test">
+        <classes>
+            <class name="com.makemytrip.testcases.TestSetup">
+
+            </class>
+            <!--class name="com.makemytrip.testcases.FlightPageTest"></class-->
+            <class name="com.makemytrip.testcases.HolidayPageTest"></class>
+
+        </classes>
+    </test>
+</suite>
